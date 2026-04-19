@@ -64,28 +64,6 @@ autosim_agent/
   outputs/
   assets/
 ```
-
-## BytePlus References Used
-
-The implementation and model choices are based on the official BytePlus ModelArk docs:
-
-- [Model list](https://docs.byteplus.com/en/docs/ModelArk/1330310)
-- [Seedance 2.0 tutorials](https://docs.byteplus.com/en/docs/ModelArk/2291680)
-- [Video generation tutorials](https://docs.byteplus.com/en/docs/ModelArk/2298881)
-- [Seedance 2.0 prompt guide](https://docs.byteplus.com/en/docs/ModelArk/2222480)
-- [API - Create task](https://docs.byteplus.com/en/docs/ModelArk/1520757)
-- [API - Query task status](https://docs.byteplus.com/en/docs/ModelArk/1521309)
-- [API - Query task list](https://docs.byteplus.com/en/docs/ModelArk/1521675)
-- [Quick start](https://docs.byteplus.com/en/docs/ModelArk/1399008)
-
-Key implementation notes from those docs:
-
-- Base URL defaults to `https://ark.ap-southeast.bytepluses.com/api/v3`
-- Text model default: `seed-2-0-lite-260228`
-- Image model default: `seedream-5-0-260128`
-- Video model default: `dreamina-seedance-2-0-fast-260128`
-- Video generation is async and follows a `create task -> poll status -> retrieve result` workflow
-
 ## Local Run
 
 ```bash
